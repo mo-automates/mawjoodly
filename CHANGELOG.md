@@ -2,6 +2,9 @@
 
 All notable changes to **Mawjoodly** are documented in this file.
 
+## [2.1.1] - 2026-12-17
+- Improved Team Live & Shoutouts dialog to verify HTTP responses and display clear error messages (e.g. `401 Unauthorized`) instead of assuming delivery succeeded.
+
 ## [2.1.0] - 2026-12-17
 - Added **Team Live & Shoutout Banner** via Google Apps Script (`MawjoodlyRelay.gs`): Admin can view live team status (`Online`, `On Break`, `Idle`, `Offline`) and send targeted or broadcast **Shoutout Callout Banners** to employee screens with acknowledgment tracking.
 
