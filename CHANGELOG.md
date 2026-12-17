@@ -2,6 +2,9 @@
 
 All notable changes to **Mawjoodly** are documented in this file.
 
+## [2.1.3] - 2026-12-17
+- Centered the Shoutout Banner badge, `28pt` message, and `Acknowledge` button cleanly inside the full-width edge-to-edge banner.
+
 ## [2.1.2] - 2026-12-17
 - Upgraded the Shoutout Callout to a full-width, edge-to-edge centered screen banner (`26pt` bold message, `#18181B` dark backdrop with `#ED1C24` red borders, and prominent `Acknowledge` button).
 
