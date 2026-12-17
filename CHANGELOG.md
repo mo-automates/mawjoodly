@@ -1,0 +1,21 @@
+# Changelog
+
+All notable changes to **Mawjoodly** are documented in this file.
+
+## [2.0.0] - 2026-12-17
+- Consolidated public releases into a single clean `v2.0.0` release.
+- Added `CHANGELOG.md`, `SECURITY.md`, `LICENSE`, and widget screenshots in `README.md`.
+- Centered custom company logos on the first line of PDF reports with proportional scaling.
+- Added optional `Department` field across First-Run Welcome, Admin Settings, IT config, PDF reports, and Google Chat cards.
+- Replaced all system MessageBox popups with styled in-app `NotoSC` dialogs.
+- Added AES-256 + HMAC-SHA256 encryption for `mawjoodly_config.json` (auto-imports, hides Settings icon, and deletes itself on first launch).
+- Added Windows DPAPI encryption for local `settings.json`, strict TLS 1.2, anti-debugger checks on Admin Unlock, and PE binary validation on auto-updates.
+
+## [1.1.0] - 2026-12-17
+- Unified the widget, About dialog, Settings, Webhook Guide, and PDF reports under the charcoal black (`#18181B`) and brand red (`#ED1C24`) theme.
+- Kept desktop widget branding as Mawjoodly while reserving custom company name and logo for PDF reports.
+- Added `ABOUT` dialog with developer profile, KSA IBAN copy button, overseas email support, and Security & Privacy summary.
+- Updated System Tray tooltip and Unlock button hover styling; added `Enter` key support and inline wrong-password errors.
+
+## [1.0.0] - 2026-12-17
+- Initial release of Mawjoodly desktop attendance and break tracker with 7 break/meeting toggles, 15-second cancel protection, idle & PC lock detection, 11:59 PM auto check-out, multi-page PDF reports, Google Chat Webhooks, and silent auto-updates.
