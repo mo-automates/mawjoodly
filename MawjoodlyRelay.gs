@@ -1,10 +1,12 @@
-// Mawjoodly Team Live & Shoutout Relay (Google Apps Script)
-// 1. Create a new Google Sheet -> Extensions -> Apps Script
-// 2. Paste this entire file into Code.gs and Save
-// 3. Deploy -> New deployment -> Web app
+// Mawjoodly Team Live, Shoutout & PDF Drive Relay (Google Apps Script)
+// 1. Use a standard @gmail.com account (corporate Workspace domains often block "Anyone" access)
+// 2. Create a new Google Sheet -> Extensions -> Apps Script
+// 3. Paste this entire file into Code.gs and Save (Ctrl + S)
+// 4. Select "authorizeDrive" in the top dropdown and click Run -> Review permissions -> Allow
+// 5. Deploy -> New deployment -> Web app
 //    - Execute as: Me
 //    - Who has access: Anyone
-// 4. Copy the Web App URL (https://script.google.com/macros/s/.../exec)
+// 6. Copy the Web App URL (https://script.google.com/macros/s/.../exec)
 //    and paste it into Mawjoodly Admin Settings -> Team Live & Shoutout Relay URL.
 
 function doPost(e) {
@@ -161,6 +163,10 @@ function getOrCreateFolder(parent, name) {
   var it = parent.getFoldersByName(name);
   if (it.hasNext()) return it.next();
   return parent.createFolder(name);
+}
+
+function authorizeDrive() {
+  getOrCreateFolder(DriveApp.getRootFolder(), "Mawjoodly Reports");
 }
 
 function jsonOut(obj) {

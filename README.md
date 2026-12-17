@@ -37,14 +37,17 @@ Mawjoodly posts live updates and daily summaries to your team's Google Chat Spac
 
 ---
 
-## Team Live Status & Shoutout Callouts (Optional)
+## Team Live Status, Shoutout Callouts & PDF Cloud Links (Optional)
 
-Admins can view everyone's live status (`Online`, `On Break`, `Idle`, `Offline`) and send prominent on-screen **Shoutout Banners** to any logged-in employee or broadcast to the whole team:
+Admins can view everyone's live status (`Online`, `On Break`, `Idle`, `Offline`), send full-width **Shoutout Banners** to employee screens, and attach a clickable **`View Full PDF Report`** button to Google Chat Check-Out cards:
 
-1. Create a Google Sheet in any Google account -> **Extensions -> Apps Script**.
-2. Paste [MawjoodlyRelay.gs](MawjoodlyRelay.gs) into `Code.gs` and save.
-3. Click **Deploy -> New deployment -> Web app** (`Execute as: Me`, `Who has access: Anyone`) and copy the Web App URL.
-4. Paste it into **⚙ Settings -> Team Live & Shoutout Relay URL** and click **Save** (or **Export IT Config**).
+1. Create a Google Sheet using a **standard `@gmail.com` account** (corporate Workspace domains often block `"Anyone"` Web App access) -> **Extensions -> Apps Script**.
+2. Paste [MawjoodlyRelay.gs](MawjoodlyRelay.gs) into `Code.gs` and press **`Ctrl + S`**.
+3. Select **`authorizeDrive`** in the top function dropdown, click **Run**, and grant Google Drive permission (`Review permissions -> Allow`).
+4. Click **Deploy -> New deployment -> Web app** (`Execute as: Me`, `Who has access: Anyone`) and copy the `/exec` Web App URL.
+5. Paste it into **⚙ Settings -> Team Live & Shoutout Relay URL** and click **Save** (or **Export IT Config**).
+
+> When updating an existing deployment later, use **Deploy -> Manage deployments -> Edit -> New version -> Deploy** so the `/exec` URL stays unchanged for existing users.
 
 ---
 
