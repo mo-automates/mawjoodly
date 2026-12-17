@@ -2,6 +2,10 @@
 
 All notable changes to **Mawjoodly** are documented in this file.
 
+## [2.0.1] - 2026-12-17
+- Embedded custom company logos directly as Base64 inside `mawjoodly_config.json` and `settings.json` so PDF reports show the organization logo on all staff PCs without needing local image files.
+- Updated `README.md` screenshot to the latest release.
+
 ## [2.0.0] - 2026-12-17
 - Consolidated public releases into a single clean `v2.0.0` release.
 - Added `CHANGELOG.md`, `SECURITY.md`, `LICENSE`, and widget screenshots in `README.md`.
