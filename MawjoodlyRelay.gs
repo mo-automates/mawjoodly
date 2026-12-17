@@ -69,6 +69,22 @@ function doPost(e) {
       return jsonOut({ ok: true, id: id });
     }
 
+    if (action === "upload_pdf") {
+      var fileName = (data.file_name || "Daily_Attendance.pdf").toString().trim();
+      var b64 = (data.pdf_base64 || "").toString();
+      var uName = (data.user_name || "User").toString().replace(/[^a-zA-Z0-9_-]/g, "_");
+      var dStr = (data.date_str || "Reports").toString().replace(/[^a-zA-Z0-9_-]/g, "");
+      if (!b64) return jsonOut({ ok: false, error: "Empty PDF" });
+
+      var rootFolder = getOrCreateFolder(DriveApp.getRootFolder(), "Mawjoodly Reports");
+      var dayFolder = getOrCreateFolder(rootFolder, dStr || "Reports");
+      var finalName = uName + "_" + fileName;
+      var blob = Utilities.newBlob(Utilities.base64Decode(b64), "application/pdf", finalName);
+      var file = dayFolder.createFile(blob);
+      file.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW);
+      return jsonOut({ ok: true, url: file.getUrl() });
+    }
+
     return jsonOut({ ok: false, error: "Unknown action" });
   } catch (err) {
     return jsonOut({ ok: false, error: err.toString() });
@@ -139,6 +155,12 @@ function markAcked(sh, id, user) {
       return;
     }
   }
+}
+
+function getOrCreateFolder(parent, name) {
+  var it = parent.getFoldersByName(name);
+  if (it.hasNext()) return it.next();
+  return parent.createFolder(name);
 }
 
 function jsonOut(obj) {

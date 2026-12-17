@@ -2,6 +2,9 @@
 
 All notable changes to **Mawjoodly** are documented in this file.
 
+## [2.2.0] - 2026-12-17
+- Added automatic **PDF Report Drive Upload** via `MawjoodlyRelay.gs` (`upload_pdf` action) and a clickable **`View Full PDF Report`** button directly inside Google Chat Check-Out Summary Cards.
+
 ## [2.1.3] - 2026-12-17
 - Centered the Shoutout Banner badge, `28pt` message, and `Acknowledge` button cleanly inside the full-width edge-to-edge banner.
 
