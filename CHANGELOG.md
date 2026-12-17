@@ -2,6 +2,9 @@
 
 All notable changes to **Mawjoodly** are documented in this file.
 
+## [2.2.1] - 2026-12-17
+- Fixed **Working During Lunch (1-2 PM)** cap so it never exceeds `60 min`, and fixed **Overtime** calculation so Early OT (`< 7:30 AM`) is not double-counted inside Post OT (`> 9h`).
+
 ## [2.2.0] - 2026-12-17
 - Added automatic **PDF Report Drive Upload** via `MawjoodlyRelay.gs` (`upload_pdf` action) and a clickable **`View Full PDF Report`** button directly inside Google Chat Check-Out Summary Cards.
 
