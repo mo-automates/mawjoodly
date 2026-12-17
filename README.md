@@ -6,6 +6,18 @@ Mawjoodly is a lightweight Windows desktop widget for tracking daily check-ins, 
 
 ---
 
+## Who Is It For?
+
+Mawjoodly is built for **small-to-mid-sized Windows teams (especially those using Google Workspace / Google Chat)** that want simple, transparent attendance and availability tracking without heavy HR software or monthly per-seat fees:
+
+- **Engineering, Operations & Maintenance Teams:** Coordinators can see in Google Chat or **Team Live** who is at their desk, in a meeting, or on a break, and send urgent **Shoutout Banners** directly to a colleague's screen.
+- **Remote, Hybrid & Distributed Teams:** Replaces manual "I'm online / stepping out / back" chat messages with one-click status buttons, idle/`Win+L` awareness, and daily PDF summaries.
+- **Shift-Based Offices & Control Rooms:** Tracks 9-hour shifts, early overtime (before 7:30 AM), post-shift overtime, late arrivals, and lunch-hour work with automatic `11:59 PM` check-out.
+- **IT Admins:** Single portable `.exe` with zero database server to maintain, encrypted IT rollout (`mawjoodly_config.json`), custom company branding on PDFs, and silent auto-updates.
+- **Freelancers & Consultants:** Clean, timestamped daily PDF/CSV timesheets of work hours, breaks, and meetings.
+
+---
+
 ## What It Does
 
 - **Always-on-Top Widget:** Compact desktop timer with a 12-hour AM/PM clock, local timezone, and shift progress bar.
