@@ -2,6 +2,9 @@
 
 All notable changes to **Mawjoodly** are documented in this file.
 
+## [2.1.0] - 2026-12-17
+- Added **Team Live & Shoutout Banner** via Google Apps Script (`MawjoodlyRelay.gs`): Admin can view live team status (`Online`, `On Break`, `Idle`, `Offline`) and send targeted or broadcast **Shoutout Callout Banners** to employee screens with acknowledgment tracking.
+
 ## [2.0.1] - 2026-12-17
 - Embedded custom company logos directly as Base64 inside `mawjoodly_config.json` and `settings.json` so PDF reports show the organization logo on all staff PCs without needing local image files.
 - Updated `README.md` screenshot to the latest release.

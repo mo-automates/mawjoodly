@@ -37,6 +37,17 @@ Mawjoodly posts live updates and daily summaries to your team's Google Chat Spac
 
 ---
 
+## Team Live Status & Shoutout Callouts (Optional)
+
+Admins can view everyone's live status (`Online`, `On Break`, `Idle`, `Offline`) and send prominent on-screen **Shoutout Banners** to any logged-in employee or broadcast to the whole team:
+
+1. Create a Google Sheet in any Google account -> **Extensions -> Apps Script**.
+2. Paste [MawjoodlyRelay.gs](MawjoodlyRelay.gs) into `Code.gs` and save.
+3. Click **Deploy -> New deployment -> Web app** (`Execute as: Me`, `Who has access: Anyone`) and copy the Web App URL.
+4. Paste it into **⚙ Settings -> Team Live & Shoutout Relay URL** and click **Save** (or **Export IT Config**).
+
+---
+
 ## Team Deployment (IT Setup)
 
 1. Download **`Mawjoodly.exe`** from [Releases](https://github.com/mo-automates/mawjoodly/releases/latest).
